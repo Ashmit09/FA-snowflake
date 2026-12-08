@@ -1,0 +1,63 @@
+{
+ "mc_minvar": {
+  "weights": {
+   "BANKBARODA": 0.015107,
+   "HDFCLIFE": 0.281062,
+   "HINDALCO": 0.124021,
+   "ITC": 0.348941,
+   "WIPRO": 0.230869
+  },
+  "ret": 0.12231719155451502,
+  "vol": 0.14025532298036983,
+  "sharpe": 0.4015333632820281
+ },
+ "mc_maxsharpe": {
+  "weights": {
+   "BANKBARODA": 0.301996,
+   "HDFCLIFE": 0.055175,
+   "HINDALCO": 0.344251,
+   "ITC": 0.286774,
+   "WIPRO": 0.011804
+  },
+  "ret": 0.19924675936904399,
+  "vol": 0.18047019464109937,
+  "sharpe": 0.7383311113174753
+ },
+ "opt_minvar": {
+  "weights": {
+   "BANKBARODA": 0.061519,
+   "HDFCLIFE": 0.259353,
+   "HINDALCO": 0.109378,
+   "ITC": 0.35,
+   "WIPRO": 0.21975
+  },
+  "ret": 0.12702123742125587,
+  "vol": 0.13940162285233612,
+  "sharpe": 0.4377369228039318
+ },
+ "opt_maxsharpe": {
+  "weights": {
+   "BANKBARODA": 0.35,
+   "HDFCLIFE": 0.0,
+   "HINDALCO": 0.35,
+   "ITC": 0.3,
+   "WIPRO": 0.0
+  },
+  "ret": 0.2072710353870675,
+  "vol": 0.18938339534509355,
+  "sharpe": 0.7459525959477286
+ },
+ "eq_weight": {
+  "weights": {
+   "BANKBARODA": 0.2,
+   "HDFCLIFE": 0.2,
+   "HINDALCO": 0.2,
+   "ITC": 0.2,
+   "WIPRO": 0.2
+  },
+  "ret": 0.159249058349879,
+  "vol": 0.15714121420993596,
+  "sharpe": 0.5934093027008246
+ },
+ "n": 10000
+}
